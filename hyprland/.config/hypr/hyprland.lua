@@ -1,6 +1,6 @@
 require("hyprland.tiling")
 require("hyprland.animations")
-require("hyprland.decoractions")
+require("hyprland.decorations")
 require("hyprland.autostart")
 require("hyprland.input")
 require("hyprland.keybindings")
