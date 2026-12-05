@@ -15,7 +15,7 @@ hl.window_rule {
 	name = "Opaque Neovim", -- (Overrides general Terminal rule)
 	match = {
 		class = "^(com.mitchellh.ghostty)$",
-		title = ".*( nvim)$",
+		title = "^(.* )?nvim( .*)?$",
 	},
 	opacity = 1,
 }
@@ -29,16 +29,6 @@ hl.window_rule {
 	move = { "monitor_w*0.744", "monitor_h*0.012" },
 	border_color = "rgba(595959aa)",
 }
-
--- Considering removing Thunderbird entirely
--- window_rule {
--- 	name = Thunderbird Specifications # (Floating all windows except the main one)
---     match:class = ^(thunderbird)$
---     match:title = ^(?!(Mozilla Thunderbird)$)$
---     float = on
---     size = monitor_w*0.5 monitor_h*0.5
---     border_color = rgba(595959aa)
--- }
 
 hl.window_rule {
 	name = "Makes Calculator a floating window",

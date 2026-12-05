@@ -20,6 +20,7 @@ theme = TokyoNight Night
 cursor-style = block
 cursor-style-blink = false
 cursor-color = #878787
+shell-integration-features = no-cursor
 
 #=====================================
 # WINDOW & UI
