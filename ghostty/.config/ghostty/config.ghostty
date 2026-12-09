@@ -34,3 +34,4 @@ window-padding-y = 0
 scrollback-limit = 10000
 
 confirm-close-surface = false
+window-inherit-working-directory = false
