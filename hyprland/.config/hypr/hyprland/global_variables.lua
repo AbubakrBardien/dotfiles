@@ -4,6 +4,7 @@ local M = {}
 
 -- M.terminal = "foot"
 M.terminal = "ghostty"
+M.terminal2 = "com.mitchellh.ghostty"
 M.browser = "brave"
 M.fileManager = "nemo"
 M.calculator = "qalculate-gtk"
