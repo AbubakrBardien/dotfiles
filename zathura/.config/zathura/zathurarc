@@ -1,12 +1,13 @@
 set selection-clipboard clipboard
-set page-padding 15
+set page-v-padding 15
+set page-h-padding 15
 set font "JetBrainsMono Nerd Font 12"
 
 set default-bg "#2c2c2c"
 set statusbar-bg "#1c1c1c"
 set inputbar-bg "#1c1c1c"
 
-map q q
+map q quit
 map p print
 map k zoom in
 map l zoom out
