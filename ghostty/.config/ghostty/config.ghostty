@@ -23,7 +23,7 @@ cursor-color = #878787
 shell-integration-features = no-cursor
 
 #=====================================
-# WINDOW & UI
+# Window & UI
 #=====================================
 
 # Window padding (in pixels)
@@ -35,3 +35,10 @@ scrollback-limit = 10000
 
 confirm-close-surface = false
 window-inherit-working-directory = false
+
+#=====================================
+# Keybindings
+#=====================================
+
+keybind = performable:ctrl+c=copy_to_clipboard
+keybind = performable:ctrl+v=paste_from_clipboard
