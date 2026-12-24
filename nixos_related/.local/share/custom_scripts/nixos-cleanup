@@ -4,6 +4,8 @@ set -euo pipefail
 echo "Current generations before cleanup:"
 sudo nix-env -p /nix/var/nix/profiles/system --list-generations
 
+read -r -p "Press any key to continue: "
+
 sudo nix-env -p /nix/var/nix/profiles/system --delete-generations +5
 sudo nix-collect-garbage
 sudo nixos-rebuild boot
